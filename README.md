@@ -8,7 +8,7 @@ I am a 4th-year Industrial Technologies Engineering student at the University of
 
 ### 🔭 Current Focus
 *   **Research Scholar at IUTA (FERES Group):** Aerodynamic and structural analysis of vertical-axis wind turbines using MATLAB.
-*   **Hardware & Automation:** Designing and implementing industrial electronics, such as ESP32-based buck converters and PLC systems.
+*   **Hardware & Automation:** Designing and implementing industrial electronics, such as power converters with STM32 control and PLC systems.
 *   **Infrastructure & Fluid Dynamics:** Programming hydraulic simulation models for plumbing and fire protection systems.
 
 ### 🏆 Highlights
@@ -16,8 +16,8 @@ I am a 4th-year Industrial Technologies Engineering student at the University of
 
 ### 🚀 Featured Projects
 *   **[VAWT strut aerodynamic losses](https://omarquiles1.github.io/en/#research):** double-multiple streamtube modelling at IUTA (ongoing research).
-*   **[MapAvilés](https://mapaviles.com/):** digital twin of Avilés with a citizen app and a [municipal dashboard](https://mapaviles-dashboard.vercel.app/).
-*   **[ESP32 buck converter](https://omarquiles1.github.io/en/#projects):** a real soldered DC-DC board, simulated and tested on the oscilloscope (10/10 at Gazi University).
+*   **[MapAvilés](https://mapaviles.com/):** digital twin of Avilés with a citizen app and a municipal dashboard.
+*   **Synchronous buck converter (lab, Gazi University):** sized, simulated in PLECS and built with STM32 digital control.
 
 ### 🛠️ Tech Stack & Tools
 
